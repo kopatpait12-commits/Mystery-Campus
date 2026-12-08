@@ -1,0 +1,14 @@
+/vendor/
+/node_modules/
+/.env
+/.env.*
+!/.env.example
+/database/*.sqlite*
+/data.json
+/public/storage
+/public/hot
+/auth.json
+/.idea/
+/.vscode/
+*.log
+.DS_Store
